@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050611">
+  <meta name="description" content="A little star, just for you.">
+  <title>A little star for you</title>
+  <link rel="icon" href="star.webp" type="image/webp">
+  <link rel="preload" href="night-sky.jpg" as="image">
+  <link rel="preload" href="star.webp" as="image">
+  <link rel="preload" href="jost-light.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="sound.js" defer></script>
+  <script src="sky.js" defer></script>
+</head>
+<body>
+  <main class="sky" aria-label="A birthday night sky">
+    <div class="night" aria-hidden="true"></div>
+    <div class="darkness" aria-hidden="true"></div>
+    <canvas id="meteors" aria-hidden="true"></canvas>
+    <div class="wish">
+      <button id="star" class="star" aria-label="Vega — make a wish and start the meteor shower" aria-describedby="message">
+        <span class="star-float">
+          <img src="star.webp" alt="" width="522" height="528" draggable="false">
+        </span>
+      </button>
+      <div class="message-wrap">
+        <p class="message" id="message" aria-live="polite">make a wish</p>
+        <p class="birthday" id="birthday" aria-hidden="true">happiest birthday, my love.</p>
+      </div>
+    </div>
+    <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Turn sound on">sound off</button>
+  </main>
+</body>
+</html>
